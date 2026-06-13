@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Главная - MegaMarket</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="header" id="main-header"></header>
+
+    <main>
+      
+      <section class="hero">
+        <div class="container hero-container">
+          <div class="hero-content">
+            <h1 class="hero-title">Всё, что вы любите,<br />в одном месте</h1>
+            <p class="hero-subtitle">
+              Откройте для себя мир премиальных товаров. Электроника, мода и
+              аксессуары высшего качества с быстрой доставкой.
+            </p>
+            <a
+              href="catalog.html"
+              class="btn btn-primary hero-btn"
+              style="display: inline-flex; align-items: center"
+            >
+              Перейти в каталог
+              <svg
+                width="20"
+                height="20"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                style="margin-left: 8px"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M14 5l7 7m0 0l-7 7m7-7H3"
+                ></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="container mt-section">
+        <h2 class="section-title">Популярные категории</h2>
+        <div class="categories-grid">
+          <a
+            href="catalog.html?category=electronics"
+            class="category-card cat-large"
+          >
+            <div
+              class="cat-bg"
+              style="
+                background-image: url(&quot;https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=800&quot;);
+              "
+            ></div>
+            <h3 class="cat-title">Электроника</h3>
+          </a>
+          <a
+            href="catalog.html?category=mens-clothing"
+            class="category-card cat-medium"
+          >
+            <div
+              class="cat-bg"
+              style="
+                background-image: url(&quot;https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=500&quot;);
+              "
+            ></div>
+            <h3 class="cat-title">Мужская одежда</h3>
+          </a>
+          <a
+            href="catalog.html?category=womens-clothing"
+            class="category-card cat-small"
+          >
+            <div
+              class="cat-bg"
+              style="
+                background-image: url('images/womens_clothing.png');
+              "
+            ></div>
+            <h3 class="cat-title">Женская одежда</h3>
+          </a>
+          <a
+            href="catalog.html?category=jewelery"
+            class="category-card cat-small"
+          >
+            <div
+              class="cat-bg"
+              style="
+                background-image: url(&quot;https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=500&quot;);
+              "
+            ></div>
+            <h3 class="cat-title">Ювелирные изделия</h3>
+          </a>
+        </div>
+      </section>
+
+      <section class="container mt-section">
+        <div class="section-header">
+          <h2 class="section-title">Хиты продаж</h2>
+          <a href="catalog.html" class="link-view-all">
+            Смотреть все
+            <svg
+              width="16"
+              height="16"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M14 5l7 7m0 0l-7 7m7-7H3"
+              ></path>
+            </svg>
+          </a>
+        </div>
+        <div class="catalog-grid" id="hits-container">
+          <p class="text-muted" style="text-align: center; width: 100%">
+            Загрузка...
+          </p>
+        </div>
+      </section>
+
+      <section class="container mt-section features-bottom">
+        <div class="feature-block">
+          <div class="feature-icon-wrapper">
+            <svg
+              width="24"
+              height="24"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"
+              ></path>
+            </svg>
+          </div>
+          <h3 class="feature-title">Быстрая доставка</h3>
+          <p class="feature-desc">
+            Доставляем заказы курьером до двери или в пункты выдачи по всей
+            стране.
+          </p>
+        </div>
+        <div class="feature-block">
+          <div class="feature-icon-wrapper">
+            <svg
+              width="24"
+              height="24"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"
+              ></path>
+            </svg>
+          </div>
+          <h3 class="feature-title">Гарантия 1 год</h3>
+          <p class="feature-desc">
+            Официальная гарантия на всю технику и электронику от производителей.
+          </p>
+        </div>
+        <div class="feature-block">
+          <div class="feature-icon-wrapper">
+            <svg
+              width="24"
+              height="24"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
+              ></path>
+            </svg>
+          </div>
+          <h3 class="feature-title">Лучшие цены</h3>
+          <p class="feature-desc">
+            Регулярные акции, скидки постоянным клиентам и программа лояльности.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-container">
+        <div>
+          <div class="footer-logo">MegaMarket</div>
+          <div class="footer-copy">© 2026 MegaMarket. All rights reserved.</div>
+        </div>
+        <div class="footer-links">
+          <a href="privacy.html">Политика конфиденциальности</a>
+          <a href="mailto:not.quelex@list.ru">Связаться с нами</a>
+        </div>
+        <div class="footer-socials">
+          <a
+            href="https://www.facebook.com/?locale=ru_RU"
+            aria-label="Facebook"
+          >
+            <svg
+              width="24"
+              height="24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"
+              ></path>
+            </svg>
+          </a>
+          <a
+            href="https://www.instagram.com/dopamineadddicted/"
+            aria-label="Instagram"
+          >
+            <svg
+              width="24"
+              height="24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              viewBox="0 0 24 24"
+            >
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="js/common.js"></script>
+    <script type="module" src="js/index.js"></script>
+  </body>
+</html>

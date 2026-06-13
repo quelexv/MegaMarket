@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Каталог - MegaMarket</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="header" id="main-header"></header>
+
+    <main
+      class="container mt-section"
+      style="margin-top: 32px; min-height: 60vh"
+    >
+      <h1 class="page-title">Каталог товаров</h1>
+
+      <div class="catalog-filters" style="max-width: 848px;">
+        <button class="filter-btn active" data-category="all">Все</button>
+        <button class="filter-btn" data-category="electronics">
+          Электроника
+        </button>
+        <button class="filter-btn" data-category="men's clothing">
+          Мужская одежда
+        </button>
+        <button class="filter-btn" data-category="women's clothing">
+          Женская одежда
+        </button>
+        <button class="filter-btn" data-category="jewelery">
+          Ювелирные изделия
+        </button>
+      </div>
+
+      <div class="catalog-grid" id="catalog-container" style="max-width: 848px;">
+        <p
+          style="
+            text-align: center;
+            width: 100%;
+            margin-top: 40px;
+            color: var(--text-muted);
+          "
+        >
+          Загрузка товаров...
+        </p>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-container">
+        <div>
+          <div class="footer-logo">MegaMarket</div>
+          <div class="footer-copy">© 2026 MegaMarket. All rights reserved.</div>
+        </div>
+        <div class="footer-links">
+          <a href="privacy.html">Политика конфиденциальности</a>
+          <a href="mailto:not.quelex@list.ru">Связаться с нами</a>
+        </div>
+        <div class="footer-socials">
+          <a
+            href="https://www.facebook.com/?locale=ru_RU"
+            aria-label="Facebook"
+          >
+            <svg
+              width="24"
+              height="24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"
+              ></path>
+            </svg>
+          </a>
+          <a
+            href="https://www.instagram.com/dopamineadddicted/"
+            aria-label="Instagram"
+          >
+            <svg
+              width="24"
+              height="24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              viewBox="0 0 24 24"
+            >
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="js/common.js"></script>
+    <script type="module" src="js/catalog.js"></script>
+  </body>
+</html>

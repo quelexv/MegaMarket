@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Вход и Регистрация - MegaMarket</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css?v=4" />
+  </head>
+  <body>
+    <header class="header" id="main-header"></header>
+
+    <main class="container auth-container">
+      <div class="auth-card">
+        <div class="auth-header-logo">
+          <h2>MegaMarket</h2>
+          <p>Войдите или создайте аккаунт</p>
+        </div>
+        <div class="auth-tabs">
+          <button class="auth-tab active" data-target="login">Вход</button>
+          <button class="auth-tab" data-target="register">Регистрация</button>
+        </div>
+
+        <div class="auth-forms">
+          
+          <form id="login-form" class="auth-form active">
+            <div class="form-group">
+              <label for="login-email">Email</label>
+              <input
+                type="email"
+                id="login-email"
+                class="form-control"
+                placeholder="example@mail.com"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="login-password">Пароль</label>
+              <input
+                type="password"
+                id="login-password"
+                class="form-control"
+                placeholder="••••••••"
+                required
+              />
+            </div>
+            <p id="login-error" class="error-msg"></p>
+            <button
+              type="submit"
+              class="btn btn-primary btn-full mt-4"
+              style="padding: 12px; font-size: 16px"
+            >
+              Войти
+            </button>
+          </form>
+
+          <form id="register-form" class="auth-form" style="display: none">
+            <div class="form-group">
+              <label for="reg-name">Имя</label>
+              <input
+                type="text"
+                id="reg-name"
+                class="form-control"
+                placeholder="Ваше Имя"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="reg-email">Email</label>
+              <input
+                type="email"
+                id="reg-email"
+                class="form-control"
+                placeholder="example@mail.com"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="reg-password">Пароль</label>
+              <input
+                type="password"
+                id="reg-password"
+                class="form-control"
+                placeholder="••••••••"
+                required
+                minlength="6"
+              />
+            </div>
+            <p id="reg-error" class="error-msg"></p>
+            <button
+              type="submit"
+              class="btn btn-primary btn-full mt-4"
+              style="padding: 12px; font-size: 16px"
+            >
+              Зарегистрироваться
+            </button>
+          </form>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-container">
+        <div>
+          <div class="footer-logo">MegaMarket</div>
+          <div class="footer-copy">© 2026 MegaMarket. All rights reserved.</div>
+        </div>
+        <div class="footer-links">
+          <a href="privacy.html">Политика конфиденциальности</a>
+          <a href="mailto:not.quelex@list.ru">Связаться с нами</a>
+        </div>
+        <div class="footer-socials">
+          <a
+            href="https://www.facebook.com/?locale=ru_RU"
+            aria-label="Facebook"
+          >
+            <svg
+              width="24"
+              height="24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"
+              ></path>
+            </svg>
+          </a>
+          <a
+            href="https://www.instagram.com/dopamineadddicted/"
+            aria-label="Instagram"
+          >
+            <svg
+              width="24"
+              height="24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              viewBox="0 0 24 24"
+            >
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="js/common.js?v=4"></script>
+    <script type="module" src="js/auth.js?v=4"></script>
+  </body>
+</html>
